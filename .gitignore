@@ -1,0 +1,21 @@
+__pycache__/
+*.pyc
+*.swp
+*.swo
+# data & large artefacts (not tracked; regenerate locally)
+data/
+fits/
+fits_subset*/
+pngs/
+nafnet_output/
+restormer_progressive/
+out/
+blur/
+sharp/
+# checkpoints other than the published model
+restormer_output/ckpt_*.pt
+restormer_output/final_model.pt
+# scratch / outputs
+*_deconv.fits
+*_restormer*.fits
+/tmp/

@@ -1,0 +1,13 @@
+torch>=2.0
+numpy
+astropy
+opencv-python
+scipy
+matplotlib
+pillow
+tqdm
+# GUI app
+pyqtgraph
+PyQt5
+# synthetic-data PSF generation (g1.py / g1_diverse.py)
+zernikepy
